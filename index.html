@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Gaines, Android Engineer</title>
+<meta name="description" content="Juan David Gaines Puyo. Senior Android and Kotlin Multiplatform engineer in Bogotá, Colombia. Offline-first and encrypted mobile apps, Jetpack Compose, KMP, and verification gates for AI-generated code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Juan David Gaines Puyo",
+ "url": "https://juandgaines.github.io/",
+ "image": "https://juandgaines.github.io/img/juan-gaines.webp",
+ "jobTitle": "Senior Android and Kotlin Multiplatform Engineer",
+ "address": {"@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO"},
+ "email": "mailto:juandavidgaines@gmail.com",
+ "sameAs": ["https://www.linkedin.com/in/juan-gaines/", "https://github.com/juandgaines"],
+ "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad Sergio Arboleda"},
+ "knowsLanguage": ["es", "en"],
+ "knowsAbout": ["Android", "Kotlin", "Kotlin Multiplatform", "Compose Multiplatform", "Jetpack Compose", "Offline-first architecture", "Client-side encryption", "Clean Architecture", "MVI", "Spring Boot", "Claude Code", "MCP", "Spec-driven development", "Static analysis", "ktlint", "Detekt", "Konsist"]
+}
+</script>
+<style>
+/* VOICE  occasion, but for engineers and recruiters: plain, specific, scannable
+   IDEA   a medicine-box label for a build: what's inside, how it was verified
+   PICTURE the verification route an AI change travels before it can ship (Prism gates)
+   COLOUR white, emerald field, pale pink field, black ink; night #04140d
+   TYPE   Schibsted Grotesk 800 for display, 400/500 for text
+   LAYOUT title across the top, the route full width under it; phone: title, route stacked, facts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0d0c,#eef6f1);--mut:light-dark(#4a524e,#a8b8af);--em:#00a86b;--emd:light-dark(#00804f,#3fd49a);--pk:light-dark(#ffd6e0,#3a1c25);--pkink:light-dark(#5a1022,#ffd6e0);--line:light-dark(#0b0d0c,#cfe3d8);--soft:light-dark(#f2f7f4,#0b2219)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+img{max-width:100%}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:10px max(5vw,16px)}
+nav .links{display:flex;gap:22px;overflow-x:auto}
+nav b{font-weight:800;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}
+nav a.cv{background:var(--ink);color:var(--bg);padding:0 16px;border-radius:999px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 12px;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,34px);line-height:1.1;letter-spacing:-.02em;font-weight:800;margin:0 0 18px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+.role{font-size:clamp(20px,2.2vw,26px);font-weight:700;line-height:1.2;margin:0 0 14px;color:var(--emd)}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:60ch}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.who{display:flex;align-items:center;gap:20px;margin-bottom:8px}
+.me{flex:none;width:clamp(84px,11vw,128px);height:auto;border-radius:50%}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:2px solid var(--line)}
+.facts div{padding:14px 16px;border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
+.facts div:nth-child(2n){border-right:0}
+.facts div:nth-last-child(-n+2){border-bottom:0}
+.facts strong{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1.1;white-space:nowrap}
+.facts span{font-size:14px;color:var(--mut)}
+.route{background:var(--em);color:#04140d;margin-top:28px}
+.route .wrap{padding:30px max(5vw,16px) 34px}
+.route h2{font-size:24px;margin-bottom:6px;color:#04140d}
+.route p{color:#04140d;margin-bottom:0}
+.route a{font-weight:700}
+.rhead{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.ctl{display:flex;gap:8px}
+.ctl button{font:inherit;font-weight:700;min-width:44px;min-height:44px;padding:0 16px;border:2px solid #04140d;background:#fff;color:#04140d;border-radius:999px;cursor:pointer}
+.ctl button:hover{background:#ffd6e0}
+.trackwrap{overflow-x:auto;padding-bottom:6px}
+.track{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));min-width:826px}
+.track::before{content:"";position:absolute;left:30px;right:calc(100% / 7 - 30px);top:20px;height:8px;background:#04140d;opacity:.25;border-radius:4px}
+.fill{position:absolute;left:30px;top:20px;height:8px;width:0;background:#04140d;border-radius:4px;transition:width 1.8s ease-in-out}
+.st{position:relative;padding:0 6px;cursor:pointer}
+.st .dot{display:block;width:48px;height:48px;border-radius:50%;background:#fff;border:4px solid #04140d;position:relative;z-index:1;transition:background .6s,transform .6s}
+.st.done .dot{background:#04140d}
+.st.now .dot{background:#ffd6e0;transform:scale(1.12)}
+.st b{display:block;margin-top:10px;font-size:15px;line-height:1.2}
+.st small{display:block;font-size:13px;line-height:1.3;color:#04140d;opacity:.85}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;margin-top:22px;align-items:start}
+.panel{background:#fff;color:#04140d;border:2px solid #04140d;border-radius:14px;padding:16px 18px}
+.sha{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-bottom:10px;font-weight:700}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+.sha code{background:#04140d;color:#fff;padding:2px 8px;border-radius:6px}
+.scroll{overflow-x:auto}
+.files{width:100%;border-collapse:collapse;font-size:14px}
+.files th{text-align:left;font-weight:700;padding:6px 8px;border-bottom:2px solid #04140d;white-space:nowrap}
+.files td{padding:7px 8px;border-bottom:1px solid #cfd8d3;white-space:nowrap}
+.files td.c{text-align:center;width:64px}
+.files .fn{font-weight:700}
+.files .meta{display:block;font-size:12.5px;color:#3c4a43;margin-top:2px}
+.files .pend{color:#9aa8a1}
+.files .ok{color:#00804f;font-weight:700}
+.files .fix{background:#ffd6e0;color:#5a1022;font-weight:700;border-radius:6px}
+.files .run{color:#04140d;font-weight:700}
+.files tr.hit td:first-child{box-shadow:inset 4px 0 0 #00a86b}
+#detail h3{font-size:19px;margin:0 0 2px;color:#04140d}
+#detail .hook{font-size:14px;margin-bottom:10px}
+#detail p{color:#04140d;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.chips li{font-size:13px;border:1.5px solid #04140d;border-radius:999px;padding:3px 10px;max-width:100%}
+.finding{border-left:4px solid #e05a7a;background:#fff4f6;padding:8px 10px;border-radius:0 8px 8px 0;margin-top:8px;font-size:14px}
+.finding code{font-size:13px}
+.passmsg{border-left:4px solid #00a86b;background:#eefaf4;padding:8px 10px;border-radius:0 8px 8px 0;font-weight:700}
+.note{font-size:14px;margin-top:16px!important}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 26px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;background:#fff}
+.shots figcaption{font-size:14px;margin-top:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:2px solid var(--line)}
+.job:last-child{border-bottom:2px solid var(--line)}
+.when{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.org{color:var(--mut);font-size:15px;margin-bottom:6px}
+ul{margin:6px 0 0;padding-left:20px}
+li{margin:4px 0;max-width:70ch}
+.pink{background:var(--pk);color:var(--pkink)}
+.pink h2,.pink h3{color:var(--pkink)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid currentColor}
+.card{padding:18px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;display:flex;flex-direction:column;gap:6px}
+.card:nth-child(3n){border-right:0}
+.card:last-child{border-bottom:0;border-right:0}
+.card.wide{grid-column:1/-1}
+.card .tag{font-size:14px;font-weight:500}
+.card a{font-weight:700}
+.tech{font-size:14px;opacity:.85;margin-top:auto}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 48px}
+.skills dt{font-weight:700}
+.skills dd{margin:2px 0 0;color:var(--mut)}
+.contact{background:var(--ink);color:var(--bg)}
+.contact a{font-weight:700}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:8px;font-size:18px}
+footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mut)}
+:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.card{border-right:0!important;border-bottom:2px solid currentColor!important}.card:last-child{border-bottom:0!important}.rgrid{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.panel{padding:12px}.files{font-size:13px}.files td:first-child,.files th:first-child{white-space:normal;overflow-wrap:anywhere}.files .fix{font-size:12px}.files .fn{font-size:12px}.files td.c{width:46px;padding:7px 4px}.files th{padding:6px 4px}.cols,.skills{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.rgrid{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr)}nav b{margin-right:auto}nav .links{order:3;width:100%;gap:18px}nav .links a{flex:none}}
+@media(prefers-reduced-motion:reduce){.fill,.st .dot{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><b>Juan Gaines</b><div class="links"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="cv" href="Juan_Gaines_CV.pdf">CV (PDF)</a></div></nav>
+
+<header class="band" id="about"><div class="wrap top">
+ <div>
+  <div class="who"><img class="me" src="img/juan-gaines.webp" width="284" height="284" alt="Juan David Gaines Puyo"><div>
+  <h1>Juan David Gaines Puyo</h1>
+  <p class="role">Senior Android &amp; Kotlin Multiplatform Engineer</p></div></div>
+  <p class="lede">I build offline-first, encrypted mobile apps in Kotlin for Android, iOS and Desktop. I work AI-first, and I make every agent change pass deterministic gates before it ships.</p>
+  <p>Based in Bogotá, Colombia (UTC-5). Open to remote roles.</p>
+ </div>
+ <div class="facts" aria-label="Key facts">
+  <div><strong>8+ years</strong><span>Android, junior to senior</span></div>
+  <div><strong>99.5%</strong><span>crash-free users at Platzi, &lt;0.5% ANRs</span></div>
+  <div><strong>~24 devs</strong><span>mentored at PL Coding, up to 100 PRs reviewed a week</span></div>
+  <div><strong>20+ apps</strong><span>supported from GMS to HMS at Huawei</span></div>
+ </div>
+</div></header>
+
+<section class="route" aria-labelledby="gates"><div class="wrap">
+ <div class="rhead">
+  <div><h2 id="gates">How an AI change ships in my workflow</h2>
+  <p>Prism runs checks from Claude Code hooks. Every file the agent touches is checked where it changed, and nothing reaches the remote until it passes.</p></div>
+  <div class="ctl"><button id="prev" type="button" aria-label="Previous step">&#8249;</button><button id="play" type="button">Pause</button><button id="next" type="button" aria-label="Next step">&#8250;</button></div>
+ </div>
+ <div class="trackwrap"><ol class="track" id="track"><li class="fill" id="fill" aria-hidden="true"></li></ol></div>
+ <div class="rgrid">
+  <div class="panel">
+   <div class="sha"><code>a7c41e9</code><span>feat(upload): retry a chunk on HTTP 503</span></div>
+   <div class="scroll"><table class="files"><thead><tr><th>Changed file, blob SHA, lines</th><th>ktlint</th><th>Detekt</th><th>Konsist</th><th>Tests</th></tr></thead><tbody id="files"></tbody></table></div>
+  </div>
+  <div class="panel" id="detail" aria-live="polite"></div>
+ </div>
+ <p class="note">Example session: the SHAs, files and findings are illustrative. The hooks, the order of the gates and the rule names are real, taken from Prism and the Detekt and Konsist setup in my <a href="https://github.com/juandgaines/greenfield">greenfield template</a>.</p>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+ <h2>Experience</h2>
+ <div class="job"><div class="when">2025 – now</div><div><h3>Senior Android &amp; KMP Engineer, Mentor and Course Collaborator</h3><div class="org">PL Coding · Remote</div><ul>
+  <li>Built Chirp features for PL Coding's Kotlin Multiplatform course, made with JetBrains: deep links, WebSocket reconnection, desktop notifications, system tray, shared permissions.</li>
+  <li>Built Foldio with an agentic workflow: zero-knowledge storage on Supabase and PostgreSQL, envelope encryption (Argon2id, AES-256-GCM), chunked resumable uploads, delta sync, optimistic concurrency versioning.</li>
+  <li>Extended Prism with single- and multi-module KMP support for its 1.0 release (Nov 2026).</li>
+  <li>Designed AI Mentor, a Kotlin/Spring Boot service that uses MCP over past reviews, requirements and API docs to draft PR feedback.</li>
+  <li>Mentored ~24 developers, reviewed up to 100 PRs a week, and moved mentees from multi-thousand-line PRs to small, stacked PRs.</li></ul></div></div>
+ <div class="job"><div class="when">2022 – 2025</div><div><h3>Tech Coach and Senior Android Developer</h3><div class="org">Platzi · Bogotá</div><ul>
+  <li>Kept the Android app at 99.5% crash-free users and &lt;0.5% ANRs.</li>
+  <li>Designed a Compose-based video learning app with ExoPlayer Media3, offline playback and adaptive UI.</li>
+  <li>Led the migration to Huawei Mobile Services and refactored the legacy codebase into a modular architecture.</li>
+  <li>Recorded courses on Jetpack Compose, Android testing and native APIs, and mentored Android developers.</li></ul></div></div>
+ <div class="job"><div class="when">2021 – 2022</div><div><h3>Senior Android Engineer</h3><div class="org">Empowerment Labs · Bogotá</div><ul>
+  <li>Built a modular, offline-first feed with Kotlin, Room, Hilt, Paging 3 and GraphQL (Apollo), plus analytics and push messaging.</li></ul></div></div>
+ <div class="job"><div class="when">2020 – 2021</div><div><h3>Developer Technology Support Engineer (DTSE) and Android Developer</h3><div class="org">Huawei · Bogotá</div><ul>
+  <li>Supported over 20 Android apps migrating from GMS to HMS, wrote migration docs and tools, and hosted workshops for mobile teams across Colombia.</li></ul></div></div>
+ <div class="job"><div class="when">2018 – 2020</div><div><h3>Android Developer, Peiky · Android Nanodegree Mentor, Udacity · Junior Android Developer, Guul</h3><div class="org">Bogotá and remote</div><ul>
+  <li>Built seller modules for a chat-driven e-commerce app, mentored over 100 Udacity students, and moved AsyncTask code to Retrofit with ViewModel and LiveData.</li></ul></div></div>
+</div></section>
+
+<section class="band pink" id="projects"><div class="wrap">
+ <h2>Projects</h2>
+ <div class="shots">
+  <figure><img src="img/chirp-tablet.webp" width="1200" height="926" alt="Chirp on a tablet: chat list and a group conversation"><figcaption>Chirp on tablet. PL Coding's KMP course app, made with JetBrains.</figcaption></figure>
+  <figure><img src="img/chirp-mobile.webp" width="1200" height="1022" alt="Chirp mobile screens"><figcaption>Chirp on mobile: sign in, a group chat, the chat list.</figcaption></figure>
+  <figure><img src="img/foldio-screens.webp" width="1200" height="1022" alt="Foldio screens: search, sync queue with a conflict and failed uploads, passphrase change"><figcaption>Foldio: search, sync with conflicts and retries, passphrase change. Design from the PL Coding Mentoring Program.</figcaption></figure>
+ </div>
+ <div class="cards">
+  <article class="card"><h3>Chirp</h3><span class="tag">Real-time chat · Android, iOS, Desktop</span><p>App from PL Coding's KMP course, made with JetBrains. Compose Multiplatform client and a modular Spring Boot backend.</p><a href="https://github.com/philipplackner/Chirp">Course repo</a><a href="https://github.com/juandgaines/chirp-backend">My backend repo</a><span class="tech">KMP · Compose Multiplatform · Ktor · WebSockets · Spring Boot</span></article>
+  <article class="card"><h3>Foldio</h3><span class="tag">Encrypted, offline-first file manager</span><p>Built for the PL Coding mentorship. Zero-knowledge storage, envelope encryption, chunked resumable uploads, delta sync.</p><a href="https://github.com/juandgaines/Foldio">GitHub</a><a href="https://foldio.pl-coding.com/swagger-ui/index.html">API docs</a><span class="tech">KMP · WorkManager · Spring Boot · Supabase · PostgreSQL</span></article>
+  <article class="card"><h3>Tasky</h3><span class="tag">Offline-first agenda · Android</span><p>Built for the PL Coding mentorship. Events, tasks and reminders that sync when back online. Reminders survive a restart.</p><a href="https://github.com/juandgaines/Tasky">GitHub</a><span class="tech">Kotlin · Compose · Hilt · Room · WorkManager · AlarmManager</span></article>
+  <article class="card"><h3>Runique</h3><span class="tag">Running tracker · Android and Wear OS</span><p>Multi-module app with auth, run tracking, analytics and a Wear OS module.</p><a href="https://github.com/juandgaines/runique">GitHub</a><span class="tech">Kotlin · Compose · Wear OS · Room · Koin · Ktor</span></article>
+  <article class="card"><h3>Prism</h3><span class="tag">Verification framework for AI-generated code</span><p>Agent hooks run lint on every edit, static analysis and unit tests at session end, and a push gate under 80% coverage. I added KMP support for 1.0.</p><span class="tech">Claude Code hooks · ktlint · Detekt · Konsist</span></article>
+  <article class="card"><h3>AI Mentor</h3><span class="tag">Internal code review assistant</span><p>Kotlin/Spring Boot service with GitHub integration. Uses MCP over past review comments, requirements and API docs to draft PR feedback, and tracks repeated mistakes.</p><span class="tech">Kotlin · Spring Boot · MCP · GitHub integration</span></article>
+  <article class="card wide"><h3>Claude Code skills</h3><span class="tag">Agentic workflow tooling</span><p>Contributed to the PL Coding mentorship's internal skills repository and introduced spec-driven development with OpenSpec and Spec Kit.</p><span class="tech">Claude Code · OpenSpec · Spec Kit · git worktrees</span></article>
+ </div>
+</div></section>
+
+<section class="band" id="teaching"><div class="wrap cols">
+ <div><h2>Teaching</h2><p>I've made Android courses for thousands of learners and mentored developers since 2018.</p></div>
+ <ul>
+  <li><a href="https://platzi.com/cursos/jetpack-android/">Platzi: Jetpack Compose course</a></li>
+  <li><a href="https://platzi.com/cursos/curso-de-android-testing/">Platzi: Android Testing course</a></li>
+  <li><a href="https://platzi.com/cursos/android-apis-nativas/">Platzi: Android Native APIs course</a></li>
+  <li>Contributor, PL Coding Kotlin Multiplatform course made with JetBrains</li>
+  <li><a href="https://www.youtube.com/watch?v=W5XTKmktnXc">Huawei HMS workshop (video)</a></li>
+ </ul>
+</div></section>
+
+<section class="band" id="skills" style="background:var(--soft)"><div class="wrap">
+ <h2>Skills</h2>
+ <dl class="skills">
+  <div><dt>Mobile</dt><dd>Kotlin, Android, Jetpack Compose, Kotlin Multiplatform, Compose Multiplatform, Wear OS, Java, Coroutines, Flow, Hilt, Koin, Room, WorkManager, Retrofit, Ktor, RxJava</dd></div>
+  <div><dt>AI-driven development</dt><dd>Claude Code, Claude SDK, MCP, RAG, agentic workflows, spec-driven development (OpenSpec, Spec Kit), parallel agents in git worktrees</dd></div>
+  <div><dt>Architecture</dt><dd>Clean Architecture, MVVM, MVI, multi-module, offline-first, C4 diagrams, REST, GraphQL, Gradle</dd></div>
+  <div><dt>Quality</dt><dd>ktlint, Detekt, Konsist, Pitest, JUnit 4 and 5, Espresso, Compose UI testing, Mockito, MockWebServer, AssertK</dd></div>
+  <div><dt>Backend and data</dt><dd>Spring Boot, Spring AI, PostgreSQL, MongoDB, SQLite, Supabase</dd></div>
+  <div><dt>Security</dt><dd>Envelope encryption, Argon2id, AES-256-GCM, OAuth2, JWT, TLS</dd></div>
+ </dl>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <h2>Let's talk</h2>
+ <p>Looking for a senior Android or KMP role, remote from Colombia. Spanish (native), English (B2, upper intermediate).</p>
+ <div class="row"><span>juandavidgaines@gmail.com</span><a href="https://www.linkedin.com/in/juan-gaines/">LinkedIn</a><a href="https://github.com/juandgaines">GitHub</a></div>
+</div></section>
+<footer>Electronics Engineering, Universidad Sergio Arboleda, Bogotá. Certification: DROP TABLE Mentoring, Philipp Lackner (2024).</footer>
+
+<script>
+{
+const S=[
+ {t:"Agent edits",h:"Claude Code session",col:-1,d:"The agent writes a change across five files in the upload feature: data, domain, presentation and a new test.",what:[],find:[]},
+ {t:"Lint every edit",h:"PostToolUse hook, ktlint",col:0,d:"Runs on each file the moment the agent saves it, so formatting never piles up.",what:["standard:no-unused-imports","standard:max-line-length","standard:trailing-comma-on-call-site","standard:function-naming"],find:[["ChunkUploader.kt:4","no-unused-imports","Removed by ktlint -F on save."]]},
+ {t:"Static analysis",h:"Stop hook, Detekt with Prism rules",col:1,d:"Runs on the modules the session touched. Prism adds its own rule set to Detekt.",what:["CyclomaticComplexMethod","LongMethod","InjectDispatcher","GlobalCoroutineUsage","MagicNumber","TooGenericExceptionCaught","SuspendGenericCatchSwallowsCancellation","NoNotNullAssertion","NoPublicMutableFlow","UniqueWorkNameIsSnakeCase"],find:[["UploadWorker.kt:58","SuspendGenericCatchSwallowsCancellation","catch (e: Exception) swallowed cancellation. The agent rethrows CancellationException and reruns."],["ChunkUploader.kt:31","MagicNumber","503 became HTTP_SERVICE_UNAVAILABLE."]]},
+ {t:"Architecture",h:"Stop hook, Konsist tests",col:2,d:"Checks layer rules across the whole project, not only the diff.",what:["domain packages depend on no framework","presentation packages never reach the network or the database","every repository function returns a typed result","every feature ViewModel declares onAction with exactly one parameter","State declarations in presentation are immutable data classes"],find:[["UploadRepository.kt","every repository function returns a typed result","retryChunk() returned Boolean. It now returns Result<Unit, UploadError>."]]},
+ {t:"Unit tests",h:"Stop hook, affected modules",col:3,d:"Runs the unit tests of every module the change touched.",what:[":upload:data 41 passed",":upload:presentation 12 passed"],find:[]},
+ {t:"Push gate",h:"pre-push, coverage of 80% or more",col:-1,d:"Blocks the push when line coverage on the changed modules is under 80%.",what:["line coverage 84.2%","threshold 80%"],find:[],pass:"84.2% is over the 80% gate. Push allowed."},
+ {t:"Push",h:"verified code only",col:-1,d:"a7c41e9 goes to origin/feature/upload-retry. Review starts from a green build.",what:[],find:[]}
+];
+const F=[
+ ["upload/data/ChunkUploader.kt","3e1f9a2","+48 \u22126",["fix","fix","ok","ok"]],
+ ["upload/data/UploadWorker.kt","9b07c4d","+22 \u22123",["ok","fix","ok","ok"]],
+ ["upload/domain/UploadRepository.kt","51ad3e8","+5 \u22121",["ok","ok","fix","ok"]],
+ ["upload/presentation/UploadViewModel.kt","c2f6b10","+14 \u22122",["ok","ok","ok","ok"]],
+ ["upload/data/ChunkUploaderTest.kt","7d44e0f","+61",["ok","ok","ok","run"]]
+];
+const LBL={ok:"\u2713",fix:"fixed",run:"ran",pend:"\u00b7"};
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const track=document.getElementById("track"),fill=document.getElementById("fill"),tb=document.getElementById("files"),det=document.getElementById("detail");
+track.insertAdjacentHTML("beforeend",S.map((s,i)=>`<li class="st" data-i="${i}"><span class="dot"></span><b>${esc(s.t)}</b><small>${esc(s.h)}</small></li>`).join(""));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let cur=0,playing=!reduce,timer=null;
+const STEP=4800;
+function render(){
+ const sts=track.querySelectorAll(".st");
+ sts.forEach((el,i)=>{el.classList.toggle("done",i<cur);el.classList.toggle("now",i===cur)});
+ const a=sts[0],b=sts[cur];
+ fill.style.width=(b.offsetLeft-a.offsetLeft)+"px";
+ const tw=track.parentElement;if(tw.scrollWidth>tw.clientWidth)tw.scrollTo({left:Math.max(0,b.offsetLeft-tw.clientWidth/3),behavior:reduce?"auto":"smooth"});
+ const col=S[cur].col;
+ tb.innerHTML=F.map(f=>{const cells=f[3].map((v,c)=>{const reached=cur>=[1,2,3,4][c];const k=reached?v:"pend";return `<td class="c ${k}">${LBL[k]}</td>`}).join("");const hit=col>=0&&f[3][col]!=="ok";const p=f[0].lastIndexOf("/");return `<tr class="${hit?"hit":""}"><td><code class="fn">${esc(f[0].slice(p+1))}</code><span class="meta">${esc(f[0].slice(0,p))} \u00b7 <code>${esc(f[1])}</code> \u00b7 ${esc(f[2])}</span></td>${cells}</tr>`}).join("");
+ const s=S[cur];
+ det.innerHTML=`<h3>${cur+1}. ${esc(s.t)}</h3><div class="hook">${esc(s.h)}</div><p>${esc(s.d)}</p>`+
+  (s.what.length?`<ul class="chips">${s.what.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>`:"")+
+  s.find.map(f=>`<div class="finding"><code>${esc(f[0])}</code> \u00b7 <b>${esc(f[1])}</b><br>${esc(f[2])}</div>`).join("")+
+  (s.pass?`<div class="passmsg">${esc(s.pass)}</div>`:"");
+ document.getElementById("play").textContent=playing?"Pause":"Play";
+}
+function go(i){cur=(i+S.length)%S.length;render();}
+let seen=false;
+function tick(){if(seen)go(cur+1);schedule();}
+function schedule(){clearTimeout(timer);if(playing)timer=setTimeout(tick,cur===S.length-1?STEP*1.6:STEP);}
+document.getElementById("play").addEventListener("click",()=>{playing=!playing;render();schedule();});
+document.getElementById("next").addEventListener("click",()=>{go(cur+1);schedule();});
+document.getElementById("prev").addEventListener("click",()=>{go(cur-1);schedule();});
+track.addEventListener("click",e=>{const li=e.target.closest(".st");if(li){go(+li.dataset.i);schedule();}});
+const ro=new ResizeObserver(()=>render());ro.observe(track);
+new IntersectionObserver(es=>{seen=es[0].isIntersecting},{threshold:0.35}).observe(document.querySelector(".route"));
+render();schedule();
+}
+</script>
+</body>
+</html>

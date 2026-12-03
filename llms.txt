@@ -1,0 +1,7 @@
+# Juan David Gaines Puyo
+
+> Senior Android and Kotlin Multiplatform engineer in Bogota, Colombia. Open to remote roles.
+
+- [Full CV in Markdown](resume.md)
+- [CV PDF](Juan_Gaines_CV.pdf)
+- [Portfolio](index.html)
