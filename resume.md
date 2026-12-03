@@ -168,7 +168,7 @@ Huawei Aug 2020 – Nov 2021**
 
 **Foldio** |
 [github.com/juandgaines/Foldio](https://github.com/juandgaines/Foldio) |
-[foldio.pl-coding.com/swagger-ui](https://foldio.pl-coding.com/swagger-ui)
+[foldio.pl-coding.com/swagger-ui/index.html](https://foldio.pl-coding.com/swagger-ui/index.html#/)
 
   - Encrypted, offline-first file manager built for the PL Coding
     mentorship. KMP client and Spring Boot backend. Public repo and API
