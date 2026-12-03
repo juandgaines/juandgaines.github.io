@@ -190,10 +190,13 @@ Huawei Aug 2020 – Nov 2021**
 
 **COURSES AND TEACHING**
 
-  - Platzi courses: Jetpack Compose, Android Testing, Android Native
-    APIs (platzi.com/cursos/jetpack-android,
-    platzi.com/cursos/curso-de-android-testing,
-    platzi.com/cursos/android-apis-nativas)
+  - Platzi courses, rated by learners:
+    [Jetpack Compose in Android](https://platzi.com/cursos/jetpack-android/)
+    4.6/5 (41 reviews),
+    [Android Testing](https://platzi.com/cursos/curso-de-android-testing/)
+    4.6/5 (15 reviews),
+    [Android Native APIs](https://platzi.com/cursos/android-apis-nativas/)
+    4.9/5 (5 reviews)
 
   - Contributor, PL Coding Kotlin Multiplatform course made with
     JetBrains

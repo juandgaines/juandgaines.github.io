@@ -112,6 +112,48 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .shots figure{margin:0}
 .shots img{display:block;width:100%;height:auto;border-radius:14px;background:#fff}
 .shots figcaption{font-size:14px;margin-top:6px}
+.sub{margin:-4px 0 18px;font-size:18px}
+.show{display:grid;gap:0;margin-bottom:34px}
+.feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 44px;align-items:center;padding:30px 0;border-top:2px solid currentColor}
+.feat:nth-child(even) .media{order:2}
+.feat figure{margin:0}
+.feat img{display:block;width:100%;height:auto;border-radius:16px;background:#fff}
+.feat figcaption{font-size:13px;margin-top:6px;opacity:.85}
+.media.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:12px;align-items:center}
+.feat h3{font-size:clamp(28px,3.2vw,40px);line-height:1.05;margin:0 0 4px;font-weight:800}
+.feat .tag{font-weight:600;margin:0 0 10px}
+.feat .links{display:flex;flex-wrap:wrap;gap:6px 20px;margin:12px 0 6px}
+.feat .links a{font-weight:700}
+.feat .tech{font-size:14px;opacity:.85;margin:0}
+.more{font-size:20px;margin:0 0 12px}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards.two .card{border-right:2px solid currentColor;border-bottom:2px solid currentColor}
+.cards.two .card:nth-child(2n){border-right:0}
+.cards.two .card:nth-last-child(-n+2){border-bottom:0}
+.thead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 48px;align-items:end;margin-bottom:22px}
+.tfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--line)}
+.tfacts div{padding:14px 16px;border-right:2px solid var(--line)}
+.tfacts div:last-child{border-right:0}
+.tfacts strong{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1.1;white-space:nowrap}
+.tfacts span{font-size:14px;color:var(--mut)}
+.courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.course{border:2px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.course .shot img{display:block;width:100%;height:auto;border-bottom:2px solid var(--line)}
+.cbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cbody h3{font-size:19px;margin:2px 0 0;line-height:1.25}
+.cbody h3 a{text-decoration:none}
+.cbody h3 a:hover{text-decoration:underline}
+.cbody p{margin:0}
+.cbody .meta{font-size:14px;color:var(--mut);margin-top:auto;padding-top:6px}
+.rate{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rate b{font-size:30px;font-weight:800;line-height:1}
+.rate>span:last-child{font-size:14px;color:var(--mut)}
+.stars{position:relative;display:inline-block;font-size:20px;letter-spacing:2px;line-height:1;color:light-dark(#cfd6d2,#2c3d35)}
+.stars::before{content:"\2605\2605\2605\2605\2605"}
+.stars i{position:absolute;left:0;top:0;width:var(--p);overflow:hidden;white-space:nowrap;color:#f5b400}
+.stars i::before{content:"\2605\2605\2605\2605\2605"}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.also{margin-top:14px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}
 .job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:2px solid var(--line)}
 .job:last-child{border-bottom:2px solid var(--line)}
@@ -137,13 +179,13 @@ li{margin:4px 0;max-width:70ch}
 .contact .row{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:8px;font-size:18px}
 footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mut)}
 :focus-visible{outline:3px solid var(--em);outline-offset:2px}
-@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.card{border-right:0!important;border-bottom:2px solid currentColor!important}.card:last-child{border-bottom:0!important}.rgrid{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:600px){.panel{padding:12px}.files{font-size:13px}.files td:first-child,.files th:first-child{white-space:normal;overflow-wrap:anywhere}.files .fix{font-size:12px}.files .fn{font-size:12px}.files td.c{width:46px;padding:7px 4px}.files th{padding:6px 4px}.cols,.skills{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.rgrid{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr)}nav b{margin-right:auto}nav .links{order:3;width:100%;gap:18px}nav .links a{flex:none}}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.feat:nth-child(even) .media{order:0}.thead{grid-template-columns:minmax(0,1fr)}.courses{grid-template-columns:minmax(0,1fr)}.cards.two{grid-template-columns:minmax(0,1fr)}.cards.two .card{border-right:0}.cards.two .card:nth-last-child(2){border-bottom:2px solid currentColor}.top{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.card{border-right:0!important;border-bottom:2px solid currentColor!important}.card:last-child{border-bottom:0!important}.rgrid{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.tfacts{grid-template-columns:minmax(0,1fr)}.tfacts div{border-right:0;border-bottom:2px solid var(--line)}.tfacts div:last-child{border-bottom:0}.media.two{grid-template-columns:minmax(0,1fr)}.panel{padding:12px}.files{font-size:13px}.files td:first-child,.files th:first-child{white-space:normal;overflow-wrap:anywhere}.files .fix{font-size:12px}.files .fn{font-size:12px}.files td.c{width:46px;padding:7px 4px}.files th{padding:6px 4px}.cols,.skills{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.rgrid{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr)}nav b{margin-right:auto}nav .links{order:3;width:100%;gap:18px}nav .links a{flex:none}}
 @media(prefers-reduced-motion:reduce){.fill,.st .dot{transition:none}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="wrap"><b>Juan Gaines</b><div class="links"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="cv" href="Juan_Gaines_CV.pdf">CV (PDF)</a></div></nav>
+<nav aria-label="Main"><div class="wrap"><b>Juan Gaines</b><div class="links"><a href="#projects">Showcase</a><a href="#workflow">Workflow</a><a href="#teaching">Teaching</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="cv" href="Juan_Gaines_CV.pdf">CV (PDF)</a></div></nav>
 
 <header class="band" id="about"><div class="wrap top">
  <div>
@@ -161,7 +203,54 @@ footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mut)}
  </div>
 </div></header>
 
-<section class="route" aria-labelledby="gates"><div class="wrap">
+<section class="band pink" id="projects"><div class="wrap">
+ <h2>Showcase</h2>
+ <p class="sub">Apps I built end to end: client, sync, security and tests.</p>
+ <div class="show">
+  <article class="feat">
+   <div class="media two">
+    <figure><img src="img/chirp-tablet.webp" width="1200" height="926" alt="Chirp on a tablet: chat list next to a group conversation" loading="lazy"></figure>
+    <figure><img src="img/chirp-mobile.webp" width="1200" height="1022" alt="Chirp on three phones: sign in, a group chat and the chat list" loading="lazy"></figure>
+   </div>
+   <div class="txt">
+    <h3>Chirp</h3>
+    <p class="tag">Real-time chat · Android, iOS, Desktop</p>
+    <p>App from PL Coding's KMP course, made with JetBrains. One Compose Multiplatform client for three platforms, WebSockets for live chat, and a modular Spring Boot backend with user, chat and notification modules.</p>
+    <p class="links"><a href="https://github.com/philipplackner/Chirp">Course repo</a><a href="https://github.com/juandgaines/chirp-backend">My backend repo</a></p>
+    <p class="tech">KMP · Compose Multiplatform · Ktor · WebSockets · Spring Boot</p>
+   </div>
+  </article>
+  <article class="feat">
+   <div class="media"><figure><img src="img/foldio-screens.webp" width="1200" height="1022" alt="Foldio on three phones: search, the sync queue with a conflict and failed uploads, and the passphrase change screen" loading="lazy"><figcaption>App design from the PL Coding Mentoring Program.</figcaption></figure></div>
+   <div class="txt">
+    <h3>Foldio</h3>
+    <p class="tag">Encrypted, offline-first file manager · Android and iOS</p>
+    <p>Zero-knowledge storage: files are encrypted on the device before upload, with envelope encryption (Argon2id, AES-256-GCM). Chunked uploads resume after the app is killed. Delta sync and optimistic concurrency resolve conflicts between devices.</p>
+    <p class="links"><a href="https://github.com/juandgaines/Foldio">GitHub</a><a href="https://foldio.pl-coding.com/swagger-ui/index.html">API docs</a></p>
+    <p class="tech">KMP · Compose Multiplatform · WorkManager · BGTaskScheduler · SQLCipher · Spring Boot</p>
+   </div>
+  </article>
+  <article class="feat">
+   <div class="media"><figure><img src="img/tasky-screens.webp" width="1200" height="1012" alt="Tasky on three phones: sign up, the daily agenda with a reminder, a task and an event, and the event detail with attendees" loading="lazy"><figcaption>App design from the PL Coding Mentoring Program.</figcaption></figure></div>
+   <div class="txt">
+    <h3>Tasky</h3>
+    <p class="tag">Offline-first agenda · Android</p>
+    <p>One timeline for events, tasks and reminders, with attendees and photos. Every feature works offline and syncs when the device is back online. Reminders are scheduled with AlarmManager and rescheduled after a restart.</p>
+    <p class="links"><a href="https://github.com/juandgaines/Tasky">GitHub</a></p>
+    <p class="tech">Kotlin · Compose · Hilt · Retrofit · Room · WorkManager · AlarmManager</p>
+   </div>
+  </article>
+ </div>
+ <h3 class="more">More work</h3>
+ <div class="cards two">
+  <article class="card"><h3>Runique</h3><span class="tag">Running tracker · Android and Wear OS</span><p>Multi-module app with auth, run tracking, analytics and a Wear OS module.</p><a href="https://github.com/juandgaines/runique">GitHub</a><span class="tech">Kotlin · Compose · Wear OS · Room · Koin · Ktor</span></article>
+  <article class="card"><h3>Prism</h3><span class="tag">Verification framework for AI-generated code</span><p>Agent hooks run lint on every edit, static analysis and unit tests at session end, and a push gate under 80% coverage. I added KMP support for 1.0.</p><span class="tech">Claude Code hooks · ktlint · Detekt · Konsist</span></article>
+  <article class="card"><h3>AI Mentor</h3><span class="tag">Internal code review assistant</span><p>Kotlin/Spring Boot service with GitHub integration. Uses MCP over past review comments, requirements and API docs to draft PR feedback, and tracks repeated mistakes.</p><span class="tech">Kotlin · Spring Boot · MCP · GitHub integration</span></article>
+  <article class="card"><h3>Claude Code skills</h3><span class="tag">Agentic workflow tooling</span><p>Contributed to the PL Coding mentorship's internal skills repository and introduced spec-driven development with OpenSpec and Spec Kit.</p><span class="tech">Claude Code · OpenSpec · Spec Kit · git worktrees</span></article>
+ </div>
+</div></section>
+
+<section class="route" id="workflow" aria-labelledby="gates"><div class="wrap">
  <div class="rhead">
   <div><h2 id="gates">How an AI change ships in my workflow</h2>
   <p>Prism runs checks from Claude Code hooks. Every file the agent touches is checked where it changed, and nothing reaches the remote until it passes.</p></div>
@@ -177,6 +266,57 @@ footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mut)}
  </div>
  <p class="note">Example session: the SHAs, files and findings are illustrative. The hooks, the order of the gates and the rule names are real, taken from Prism and the Detekt and Konsist setup in my <a href="https://github.com/juandgaines/greenfield">greenfield template</a>.</p>
 </div></section>
+
+<section class="band" id="teaching"><div class="wrap">
+ <div class="thead">
+  <div><h2>Teaching</h2><p>I teach Android on Platzi and have mentored developers since 2018.</p></div>
+  <div class="tfacts" aria-label="Course ratings">
+   <div><strong>3</strong><span>Android courses on Platzi, in Spanish</span></div>
+   <div><strong>4.6 to 4.9</strong><span>out of 5 from learners</span></div>
+   <div><strong>61</strong><span>learner reviews</span></div>
+  </div>
+ </div>
+ <div class="courses">
+  <article class="course">
+   <a href="https://platzi.com/cursos/jetpack-android/" class="shot"><img src="img/platzi-compose.webp" width="1200" height="395" alt="Platzi page of the course Curso de Jetpack Compose en Android, rated 4.6 from 41 reviews" loading="lazy"></a>
+   <div class="cbody">
+    <div class="rate"><b>4.6</b><span class="stars" style="--p:92.0%" aria-hidden="true"><i></i></span><span>41 reviews</span></div>
+    <span class="sr">Rated 4.6 out of 5 from 41 reviews.</span>
+    <h3><a href="https://platzi.com/cursos/jetpack-android/">Jetpack Compose in Android</a></h3>
+    <p>Modern Android UI with Compose: Material 3, architecture, navigation, Room and Hilt.</p>
+    <p class="meta">Intermediate · 19 classes · 5 h of video · Published Nov 2024</p>
+   </div>
+  </article>
+  <article class="course">
+   <a href="https://platzi.com/cursos/curso-de-android-testing/" class="shot"><img src="img/platzi-testing.webp" width="1200" height="395" alt="Platzi page of the course Curso de Android Testing, rated 4.6 from 15 reviews" loading="lazy"></a>
+   <div class="cbody">
+    <div class="rate"><b>4.6</b><span class="stars" style="--p:92.0%" aria-hidden="true"><i></i></span><span>15 reviews</span></div>
+    <span class="sr">Rated 4.6 out of 5 from 15 reviews.</span>
+    <h3><a href="https://platzi.com/cursos/curso-de-android-testing/">Android Testing</a></h3>
+    <p>From unit tests to E2E: coroutines, Flows and MockWebServer.</p>
+    <p class="meta">Intermediate · 16 classes · 3 h of video · Published Apr 2025</p>
+   </div>
+  </article>
+  <article class="course">
+   <a href="https://platzi.com/cursos/android-apis-nativas/" class="shot"><img src="img/platzi-apis.webp" width="1200" height="395" alt="Platzi page of the course Curso de Android: Integración de APIs nativas, rated 4.9 from 5 reviews" loading="lazy"></a>
+   <div class="cbody">
+    <div class="rate"><b>4.9</b><span class="stars" style="--p:98.0%" aria-hidden="true"><i></i></span><span>5 reviews</span></div>
+    <span class="sr">Rated 4.9 out of 5 from 5 reviews.</span>
+    <h3><a href="https://platzi.com/cursos/android-apis-nativas/">Android: Native API Integration</a></h3>
+    <p>Maps, location tracking, camera, services, notifications and broadcast receivers with Kotlin and Compose.</p>
+    <p class="meta">Advanced · 33 classes · 5 h of video · Published Apr 2025</p>
+   </div>
+  </article>
+ </div>
+ <p class="note">Ratings as shown on each Platzi course page, December 2026.</p>
+ <ul class="also">
+  <li>Contributor, PL Coding's Kotlin Multiplatform course made with JetBrains.</li>
+  <li>Mentor at PL Coding: ~24 developers, up to 100 PRs reviewed a week.</li>
+  <li><a href="https://www.youtube.com/watch?v=W5XTKmktnXc">Huawei HMS workshop (video)</a></li>
+ </ul>
+</div></section>
+
+
 
 <section class="band" id="work"><div class="wrap">
  <h2>Experience</h2>
@@ -199,34 +339,9 @@ footer{padding:18px max(5vw,16px);font-size:14px;color:var(--mut)}
   <li>Built seller modules for a chat-driven e-commerce app, mentored over 100 Udacity students, and moved AsyncTask code to Retrofit with ViewModel and LiveData.</li></ul></div></div>
 </div></section>
 
-<section class="band pink" id="projects"><div class="wrap">
- <h2>Projects</h2>
- <div class="shots">
-  <figure><img src="img/chirp-tablet.webp" width="1200" height="926" alt="Chirp on a tablet: chat list and a group conversation"><figcaption>Chirp on tablet. PL Coding's KMP course app, made with JetBrains.</figcaption></figure>
-  <figure><img src="img/chirp-mobile.webp" width="1200" height="1022" alt="Chirp mobile screens"><figcaption>Chirp on mobile: sign in, a group chat, the chat list.</figcaption></figure>
-  <figure><img src="img/foldio-screens.webp" width="1200" height="1022" alt="Foldio screens: search, sync queue with a conflict and failed uploads, passphrase change"><figcaption>Foldio: search, sync with conflicts and retries, passphrase change. Design from the PL Coding Mentoring Program.</figcaption></figure>
- </div>
- <div class="cards">
-  <article class="card"><h3>Chirp</h3><span class="tag">Real-time chat · Android, iOS, Desktop</span><p>App from PL Coding's KMP course, made with JetBrains. Compose Multiplatform client and a modular Spring Boot backend.</p><a href="https://github.com/philipplackner/Chirp">Course repo</a><a href="https://github.com/juandgaines/chirp-backend">My backend repo</a><span class="tech">KMP · Compose Multiplatform · Ktor · WebSockets · Spring Boot</span></article>
-  <article class="card"><h3>Foldio</h3><span class="tag">Encrypted, offline-first file manager</span><p>Built for the PL Coding mentorship. Zero-knowledge storage, envelope encryption, chunked resumable uploads, delta sync.</p><a href="https://github.com/juandgaines/Foldio">GitHub</a><a href="https://foldio.pl-coding.com/swagger-ui/index.html">API docs</a><span class="tech">KMP · WorkManager · Spring Boot · Supabase · PostgreSQL</span></article>
-  <article class="card"><h3>Tasky</h3><span class="tag">Offline-first agenda · Android</span><p>Built for the PL Coding mentorship. Events, tasks and reminders that sync when back online. Reminders survive a restart.</p><a href="https://github.com/juandgaines/Tasky">GitHub</a><span class="tech">Kotlin · Compose · Hilt · Room · WorkManager · AlarmManager</span></article>
-  <article class="card"><h3>Runique</h3><span class="tag">Running tracker · Android and Wear OS</span><p>Multi-module app with auth, run tracking, analytics and a Wear OS module.</p><a href="https://github.com/juandgaines/runique">GitHub</a><span class="tech">Kotlin · Compose · Wear OS · Room · Koin · Ktor</span></article>
-  <article class="card"><h3>Prism</h3><span class="tag">Verification framework for AI-generated code</span><p>Agent hooks run lint on every edit, static analysis and unit tests at session end, and a push gate under 80% coverage. I added KMP support for 1.0.</p><span class="tech">Claude Code hooks · ktlint · Detekt · Konsist</span></article>
-  <article class="card"><h3>AI Mentor</h3><span class="tag">Internal code review assistant</span><p>Kotlin/Spring Boot service with GitHub integration. Uses MCP over past review comments, requirements and API docs to draft PR feedback, and tracks repeated mistakes.</p><span class="tech">Kotlin · Spring Boot · MCP · GitHub integration</span></article>
-  <article class="card wide"><h3>Claude Code skills</h3><span class="tag">Agentic workflow tooling</span><p>Contributed to the PL Coding mentorship's internal skills repository and introduced spec-driven development with OpenSpec and Spec Kit.</p><span class="tech">Claude Code · OpenSpec · Spec Kit · git worktrees</span></article>
- </div>
-</div></section>
 
-<section class="band" id="teaching"><div class="wrap cols">
- <div><h2>Teaching</h2><p>I've made Android courses for thousands of learners and mentored developers since 2018.</p></div>
- <ul>
-  <li><a href="https://platzi.com/cursos/jetpack-android/">Platzi: Jetpack Compose course</a></li>
-  <li><a href="https://platzi.com/cursos/curso-de-android-testing/">Platzi: Android Testing course</a></li>
-  <li><a href="https://platzi.com/cursos/android-apis-nativas/">Platzi: Android Native APIs course</a></li>
-  <li>Contributor, PL Coding Kotlin Multiplatform course made with JetBrains</li>
-  <li><a href="https://www.youtube.com/watch?v=W5XTKmktnXc">Huawei HMS workshop (video)</a></li>
- </ul>
-</div></section>
+
+
 
 <section class="band" id="skills" style="background:var(--soft)"><div class="wrap">
  <h2>Skills</h2>
